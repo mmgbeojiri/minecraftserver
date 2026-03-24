@@ -1,0 +1,1 @@
+java -Xms8G -Xmx12G -jar paper-1.21.11-127.jar --nogui
