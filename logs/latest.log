@@ -1,0 +1,8 @@
+[13:33:12] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.1+8-LTS; Microsoft Microsoft-12574222) on Linux 6.8.0-1044-azure (amd64)
+[13:33:12] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-127-main@bd74bf6 (2026-03-10T02:55:23Z) for Minecraft 1.21.11
+[13:33:12] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[13:33:12] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
+[13:33:13] [Paper Plugin Remapper Thread - 1/INFO]: [ReobfServer] Remapping server...
+[13:33:21] [ServerMain/WARN]: Failed to load eula.txt
+[13:33:21] [ServerMain/INFO]: You need to agree to the EULA in order to run the server. Go to eula.txt for more info.
+[13:33:22] [Paper Plugin Remapper Thread - 1/INFO]: [ReobfServer] Done remapping server in 9773ms.
